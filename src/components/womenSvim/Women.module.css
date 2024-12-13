@@ -1,0 +1,30 @@
+.cardBig {
+  width: 100%;
+  max-width: 416px;
+  border-radius: 10px;
+  margin: 0 auto;
+  position: relative;
+  border: none;
+  border-bottom: 7px solid #018abe;
+}
+.cardMin {
+  width: 100%;
+  max-width: 416px;
+  border-radius: 10px;
+  margin: 0 auto;
+  position: relative;
+  border: none;
+}
+.posAbs {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 33.6px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #fff;
+  font-family: "El Messiri", sans-serif;
+}

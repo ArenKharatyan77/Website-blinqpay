@@ -1,0 +1,23 @@
+.nav_btn{
+    font-family: 'Proxima Nova Condensed', sans-serif;
+    background-color: rgba(1, 138, 190, 1);
+    background-color: rgba(255, 255, 255, 1);
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1298px;
+    margin: 0 auto;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.nav_btn{
+    background-color: #018ABE;
+    color: #fff;
+    padding: 9px 15px;
+    border-radius: 3px;
+    font-weight: 600;
+    font-size: 13px;
+    border: none;
+}
