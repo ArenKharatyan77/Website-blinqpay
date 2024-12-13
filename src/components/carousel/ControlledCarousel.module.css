@@ -1,0 +1,8 @@
+.carousel {
+  height: 350px;
+  margin-bottom: 150px;
+}
+
+.carousel .carousel-inner {
+  height: 100%;
+}

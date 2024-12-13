@@ -1,30 +1,71 @@
-.cardBig {
-  width: 100%;
-  max-width: 416px;
-  border-radius: 10px;
-  margin: 0 auto;
-  position: relative;
-  border: none;
-  border-bottom: 7px solid #018abe;
+.parent {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-column-gap: 24px;
+  grid-row-gap: 24px;
+  height: 540px;
+  margin-bottom: 150px;
 }
-.cardMin {
+.parent img {
   width: 100%;
-  max-width: 416px;
-  border-radius: 10px;
-  margin: 0 auto;
-  position: relative;
-  border: none;
+  height: 100%;
 }
-.posAbs {
+
+.parent div {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  position: relative;
+}
+
+.div1 {
+  grid-area: 1 / 1 / 3 / 2;
+}
+.div2 {
+  grid-area: 1 / 2 / 2 / 3;
+}
+.div3 {
+  grid-area: 1 / 3 / 2 / 4;
+}
+.div4 {
+  grid-area: 2 / 2 / 3 / 3;
+}
+.div5 {
+  grid-area: 2 / 3 / 3 / 4;
+}
+
+.title {
+  margin: 0;
   position: absolute;
-  bottom: 50px;
-  left: 50px;
+  left: 40px;
+  bottom: 30px;
+  font-family: "El Messiri", sans-serif;
   font-size: 24px;
   font-weight: 700;
   line-height: 33.6px;
   text-align: left;
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
-  color: #fff;
-  font-family: "El Messiri", sans-serif;
+  color: white;
 }
+
+/* .parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 540px;
+  gap: 24px;
+}
+
+.div2 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.div3 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+} */

@@ -1,3 +1,10 @@
+.main {
+  max-width: 1296px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
 .backImage {
   background-image: url("/public/assets/back.png"); /* Путь от корня public */
   background-size: cover;
@@ -6,11 +13,12 @@
   width: 100%;
   max-width: 1296px;
   margin: 0 auto;
-  height: 100vh;
+  height: 600px;
   padding-top: 135px;
   border-radius: 10px;
   margin-top: 50px;
   font-family: "El Messiri", sans-serif;
+  margin-bottom: 150px;
 }
 .paragh,
 .heading {
@@ -36,4 +44,3 @@
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
 }
-  

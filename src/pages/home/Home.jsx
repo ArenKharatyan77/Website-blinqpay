@@ -2,21 +2,34 @@ import React from "react";
 // import "./Home.css"
 import styles from "./Home.module.css";
 import Women from "../../components/womenSvim/Women";
+import CustomTitle from "../../components/title/CustomTitle";
+import ControlledCarousel from "../../components/carousel/ControlledCarousel";
+import HomeSection2 from "../../components/home-section2/HomeSection2";
+import Price from "../../components/price/Price";
 
 const Home = () => {
+  const titleProps = {
+    fontSize: "24px",
+    fill: "white",
+  };
+
   return (
-    <main>
-      <div className="section1">
+    <main className={styles.main}>
+      <div className={styles.section1}>
         <div className={styles.backImage}>
-          <p className={styles.paragh}>Укрепление здоровья</p>
+          <CustomTitle {...titleProps}>Укрепление здоровья</CustomTitle>
           <h1 className={styles.heading}>Акватерапия RitmStyle</h1>
         </div>
       </div>
-      <div className="section2">
-        <h2>Сеансы RitmStyle</h2>
-        <div className="container">
-          <Women/>
-        </div>
+      <div className={styles.section2}>
+        <CustomTitle>Сеансы RitmStyle</CustomTitle>
+        <Women />
+        <CustomTitle>Отзывы</CustomTitle>
+        <ControlledCarousel />
+        <CustomTitle>Об RitmStyle</CustomTitle>
+        <HomeSection2 />
+        <CustomTitle>Стоимость сеансов</CustomTitle>
+        <Price />
       </div>
     </main>
   );

@@ -1,0 +1,38 @@
+.container {
+  max-width: 1076px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  margin-bottom: 150px;
+}
+.container > div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.container img {
+  max-width: 526px;
+  width: 100%;
+}
+.text {
+  max-width: 466px;
+  width: 100%;
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 22.4px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+}
+
+.text span {
+  display: block;
+  margin-bottom: 30px;
+}
