@@ -1,0 +1,44 @@
+.parentBlock {
+  background-color: #018abe;
+  max-width: 392px;
+  width: 100%;
+  padding: 35px 45px 35px 45px;
+  color: #fff;
+  width: 100%;
+  width: 392px;
+  font-family: 'Proxima Nova Condensed', sans-serif;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.parentBlock h3 {
+  margin-bottom: 20px;
+}
+.compo {
+  margin-bottom: 21px;
+  gap: 20px;
+  display: flex;
+}
+.parentBlock p {
+  align-self: center;
+}
+.customButton {
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 13px;
+  color: #018abe;
+  background-color: #ffffff;
+  border-radius: 3px;
+  padding: 9px 15px;
+  border: none;
+  font-weight: 600;
+  line-height: 18.2px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+.flexBlock {
+  display: flex;
+  margin: 0 auto;
+  max-width: 1076px;
+  width: 100%;
+  gap: 48px;
+}

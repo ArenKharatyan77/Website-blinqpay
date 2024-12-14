@@ -6,6 +6,7 @@ import CustomTitle from "../../components/title/CustomTitle";
 import ControlledCarousel from "../../components/carousel/ControlledCarousel";
 import HomeSection2 from "../../components/home-section2/HomeSection2";
 import Price from "../../components/price/Price";
+import HomeSection3 from "../../components/mapAndAbout/HomeSection3";
 
 const Home = () => {
   const titleProps = {
@@ -30,6 +31,7 @@ const Home = () => {
         <HomeSection2 />
         <CustomTitle>Стоимость сеансов</CustomTitle>
         <Price />
+        <HomeSection3 />
       </div>
     </main>
   );
