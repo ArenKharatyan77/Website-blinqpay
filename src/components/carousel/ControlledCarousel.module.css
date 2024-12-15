@@ -6,3 +6,29 @@
 .carousel .carousel-inner {
   height: 100%;
 }
+.carousel2 {
+  padding: 80px 60px;
+  background-color: #018abe;
+  height: 350px;
+  border-radius: 10px;
+}
+.paragh {
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 19.6px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.heading {
+  margin-bottom: 20px;
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}

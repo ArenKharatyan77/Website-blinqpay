@@ -1,34 +1,72 @@
 import React from "react";
+import { NavLink, useLocation } from "react-router-dom"; // useLocation для определения текущего пути
 import style from "./Navbar.module.css";
-import { Link } from "react-router-dom";
 
 const Navbar = () => {
+  const location = useLocation();
+
+  // Проверяем, активна ли страница "News"
+  const isNewsPage = location.pathname === "/news" || location.pathname === '/session' || location.pathname === '/blog';
+
   return (
-    <div className={style.navbar}>
+    <div className={`${style.navbar} ${isNewsPage ? style.news_active : ""}`}>
       <div>
-        <Link to="/">
-          <img src="./assets/logoApp.png" alt="" />
-        </Link>
+        <NavLink to="/">
+          <img src="./assets/logoApp.png" alt="Logo" />
+        </NavLink>
       </div>
-      <div className={style.navbar_links}>
-        <Link className={style.navLinks} to="/">
+      {/* Добавляем класс с динамическими стилями */}
+      <div
+        className={`${style.navbar_links} `}
+      >
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/"
+        >
           Home
-        </Link>
-        <Link className={style.navLinks} to="/sessions">
+        </NavLink>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/session"
+        >
           Session
-        </Link>
-        <Link className={style.navLinks} to="/reviews">
+        </NavLink>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/reviews"
+        >
           Reviews
-        </Link>
-        <Link className={style.navLinks} to="/news">
+        </NavLink>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/news"
+        >
           News
-        </Link>
-        <Link className={style.navLinks} to="/about">
+        </NavLink>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/about"
+        >
           About
-        </Link>
-        <Link className={style.navLinks} to="/blog">
+        </NavLink>
+        <NavLink
+          className={({ isActive }) =>
+            isActive ? `${style.navLinks} ${style.active}` : style.navLinks
+          }
+          to="/blog"
+        >
           Blog
-        </Link>
+        </NavLink>
       </div>
       <div>
         <button className={style.nav_btn}>Записаться на сеанс</button>

@@ -11,3 +11,6 @@ body {
 .carousel-inner{
   height: 100%;
 }
+button {
+  cursor: pointer;
+}

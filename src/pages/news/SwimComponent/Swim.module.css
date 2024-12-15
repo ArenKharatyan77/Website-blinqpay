@@ -1,0 +1,45 @@
+.swimBlockGlobal {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1296px;
+  margin: 0 auto;
+  width: 100%;
+  gap: 24px;
+  margin-bottom: 120px;
+  justify-content: space-between;
+}
+.block1 {
+  border-radius: 10px;
+  position: relative;
+}
+.spanes,
+.paragh {
+  position: absolute;
+}
+.spanes {
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18.9px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #fff;
+  padding: 6px 12px;
+  background-color: #018abe;
+  border-radius: 5px;
+  left: 35px;
+  top: 30px;
+}
+.paragh {
+  font-family: "El Messiri";
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 29.4px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+
+  bottom: 30px;
+  left: 35px;
+}

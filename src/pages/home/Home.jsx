@@ -7,6 +7,7 @@ import ControlledCarousel from "../../components/carousel/ControlledCarousel";
 import HomeSection2 from "../../components/home-section2/HomeSection2";
 import Price from "../../components/price/Price";
 import HomeSection3 from "../../components/mapAndAbout/HomeSection3";
+import Footer from "../../components/footer/Footer";
 
 const Home = () => {
   const titleProps = {
@@ -32,6 +33,7 @@ const Home = () => {
         <CustomTitle>Стоимость сеансов</CustomTitle>
         <Price />
         <HomeSection3 />
+        <Footer/>
       </div>
     </main>
   );

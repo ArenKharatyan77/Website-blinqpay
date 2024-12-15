@@ -1,0 +1,58 @@
+.parentBlock {
+  margin: 0 auto;
+  max-width: 1296px;
+  width: 100%;
+  padding: 50px 60px;
+  border: 2px solid #018abe;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.parentBlock:not(:last-child){
+    margin-bottom: 45px;
+}
+.spanes {
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18.9px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #fff;
+  padding: 6px 12px;
+  background-color: #018abe;
+  border-radius: 5px;
+  left: 35px;
+  top: 30px;
+  /* margin-bottom: 50px; */
+  border: none;
+}
+
+.heading {
+  font-family: "El Messiri";
+  font-size: 24px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 33.6px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+.paragh {
+  font-family: "Proxima Nova Condensed", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 22.4px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 40px;
+}
+.classAbout,
+.blockImage {
+  max-width: 564px;
+  width: 100%;
+}

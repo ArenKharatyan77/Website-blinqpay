@@ -1,11 +1,11 @@
 import React from 'react'
 import { Route, Routes } from 'react-router-dom'
 import Home from '../../pages/home/Home'
-import Session from '../../pages/Session'
+import Session from '../../pages/session/Session'
 import Reviews from '../../pages/Reviews'
-import News from '../../pages/News'
+import News from '../../pages/news/News'
 import About from '../../pages/About'
-import Blog from '../../pages/Blog'
+import Blog from '../../pages/blog/Blog'
 
 const Routing = () => {
   return (
