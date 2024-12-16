@@ -1,3 +1,13 @@
+.bg {
+  background-color: rgba(22, 40, 49, 1) !important;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.bg .container {
+  background-color: transparent!important
+}
+
 .nav_btn {
   font-family: "Proxima Nova Condensed", sans-serif;
   background-color: rgba(1, 138, 190, 1);
@@ -25,7 +35,7 @@
 .navLinks {
   display: block;
   text-decoration: none;
-  color: #ffffff;
+  color: #ffffff!important;
 }
 .navbar_links {
   display: flex;
@@ -57,7 +67,6 @@
   padding-bottom: 30px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.5); /* Белая граница с 50% прозрачности */
 }
-
 
 /* -------media--------- */
 
