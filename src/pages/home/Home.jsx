@@ -33,7 +33,7 @@ const Home = () => {
         <CustomTitle>Стоимость сеансов</CustomTitle>
         <Price />
         <HomeSection3 />
-        <Footer/>
+        <Footer />
       </div>
     </main>
   );

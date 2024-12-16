@@ -6,7 +6,10 @@ const Navbar = () => {
   const location = useLocation();
 
   // Проверяем, активна ли страница "News"
-  const isNewsPage = location.pathname === "/news" || location.pathname === '/session' || location.pathname === '/blog';
+  const isNewsPage =
+    location.pathname === "/news" ||
+    location.pathname === "/session" ||
+    location.pathname === "/blog";
 
   return (
     <div className={`${style.navbar} ${isNewsPage ? style.news_active : ""}`}>
@@ -16,9 +19,7 @@ const Navbar = () => {
         </NavLink>
       </div>
       {/* Добавляем класс с динамическими стилями */}
-      <div
-        className={`${style.navbar_links} `}
-      >
+      <div className={`${style.navbar_links} `}>
         <NavLink
           className={({ isActive }) =>
             isActive ? `${style.navLinks} ${style.active}` : style.navLinks

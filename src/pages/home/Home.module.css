@@ -27,7 +27,7 @@
   color: #fff;
 }
 .paragh {
-  font-family: El Messiri;
+  font-family: "El Messiri";
   font-size: 24px;
   font-weight: 700;
   line-height: 33.6px;
@@ -43,4 +43,16 @@
   text-align: center;
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
+}
+
+@media (max-width: 480px) {
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+}
+
+@media (min-width: 1025px) {
 }

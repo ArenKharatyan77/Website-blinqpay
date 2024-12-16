@@ -5,10 +5,10 @@ body {
 }
 
 body {
-  background-color: rgba(22, 40, 49, 1)!important;
+  background-color: rgba(22, 40, 49, 1) !important;
 }
 
-.carousel-inner{
+.carousel-inner {
   height: 100%;
 }
 button {
