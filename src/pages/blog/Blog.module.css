@@ -56,3 +56,157 @@
   max-width: 564px;
   width: 100%;
 }
+
+
+
+
+@media (max-width: 320px) {
+  .parentBlock{
+    display: block;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    transition: all 0.7 esae;
+    padding: 20px;
+    overflow: hidden;
+    transition: all 0.7 esae;
+  }
+  .classAbout,.blockImage{
+    max-width: auto;
+    margin: 0 auto;
+    width: 100%;
+    transition: all 0.7 esae;
+  }
+  .blockImage{
+    margin-bottom: 40px;
+    transition: all 0.7 esae;
+    max-width: 500px;
+  }
+  .blockImage img{
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .classAbout{
+    text-align: center;
+  }
+  .classAbout h3, .classAbout p {
+    text-align: center;
+  }
+  .classAbout p {
+    font-size: 15px;
+  }
+  .classAbout h3 {
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .parentBlock{
+    display: block;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    transition: all 0.7 esae;
+
+  }
+  .classAbout,.blockImage{
+    max-width: auto;
+    margin: 0 auto;
+    width: 100%;
+    transition: all 0.7 esae;
+  }
+  .blockImage{
+    margin-bottom: 40px;
+    transition: all 0.7 esae;
+    max-width: 500px;
+  }
+  .blockImage img{
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .classAbout{
+    text-align: center;
+  }
+  .classAbout h3, .classAbout p {
+    text-align: center;
+  }
+  .classAbout p {
+    font-size: 20px;
+  }
+  .classAbout h3 {
+    font-size: 24px;
+  }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .parentBlock{
+    display: block;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    transition: all 0.7 esae;
+
+  }
+  .classAbout,.blockImage{
+    max-width: auto;
+    margin: 0 auto;
+    width: 100%;
+    transition: all 0.7 esae;
+  }
+  .blockImage{
+    margin-bottom: 40px;
+    transition: all 0.7 esae;
+    max-width: 500px;
+  }
+  .blockImage img{
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .classAbout{
+    text-align: center;
+  }
+  .classAbout h3, .classAbout p {
+    text-align: center;
+  }
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .parentBlock{
+    display: block;
+    margin: 0 auto;
+    max-width: 800px;
+    transition: all 0.7 esae;
+
+  }
+  .classAbout,.blockImage{
+    max-width: auto;
+    margin: 0 auto;
+    width: 100%;
+    transition: all 0.7 esae;
+  }
+  .blockImage{
+    margin-bottom: 40px;
+    transition: all 0.7 esae;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .blockImage {
+    margin-right: 25px;
+    transition: all 0.7 esae;
+  }
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
+  .blockImage {
+    margin-right: 25px;
+    transition: all 0.7 esae;
+  }
+}

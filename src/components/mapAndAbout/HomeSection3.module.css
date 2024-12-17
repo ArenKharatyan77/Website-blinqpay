@@ -1,17 +1,16 @@
 .parentBlock {
   background-color: #018abe;
   max-width: 392px;
-  width: 100%;
+  width: 392px;
   padding: 35px 45px 35px 45px;
   color: #fff;
   width: 100%;
-  width: 392px;
-  font-family: 'Proxima Nova Condensed', sans-serif;
+  font-family: "Proxima Nova Condensed", sans-serif;
   border-radius: 10px;
   max-height: 290px;
   height: 100%;
 }
-.parentBlock:not(:last-child){
+.parentBlock:not(:last-child) {
   margin-bottom: 24px;
 }
 .parentBlock h3 {
@@ -48,12 +47,159 @@
   max-width: 1296px;
   width: 100%;
 }
-.map{
+.map {
   /* max-width: 856px; */
   width: 100%;
 }
-.map2{
+.map2 {
   /* max-width: 856px; */
   width: 100%;
   max-height: 602px;
 }
+
+@media (max-width: 320px) {
+  .flexBlock {
+    display: block;
+    margin-top: 100px;
+    transition: all 0.7s ease;
+  }
+  .parentBlock {
+    padding: 5px;
+    padding-bottom: 15px;
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 50px;
+    overflow: hidden;
+    transition: all 0.7s ease;
+  }
+  .parentBlock h3 {
+    text-align: center;
+    font-size: 16px;
+  }
+  .parentBlock p {
+    font-size: 10px;
+  }
+  .compo {
+    max-width: 200px;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+    /* display: block; */
+  }
+  .customButton {
+    display: block;
+    margin: 0 auto;
+    padding: 3px;
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .flexBlock {
+    display: block;
+    margin-top: 100px;
+    transition: all 0.7s ease;
+  }
+  .parentBlock {
+    padding: 15px;
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 50px;
+    overflow: hidden;
+    transition: all 0.7s ease;
+  }
+  .parentBlock h3 {
+    text-align: center;
+  }
+  .parentBlock p {
+    font-size: 12px;
+  }
+  .compo {
+    max-width: 200px;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+  .customButton {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .flexBlock {
+    display: block;
+    margin-top: 100px;
+    transition: all 0.7s ease;
+  }
+  .parentBlock {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 50px;
+    overflow: hidden;
+    min-width: 0px;
+    transition: all 0.7s ease;
+  }
+  .parentBlock h3 {
+    text-align: center;
+  }
+  .compo {
+    max-width: 200px;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+  .customButton {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .flexBlock {
+    display: block;
+    margin-top: 100px;
+    transition: all 0.7s ease;
+  }
+  .parentBlock {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 50px;
+    overflow: hidden;
+    transition: all 0.7s ease;
+  }
+  .parentBlock h3 {
+    text-align: center;
+  }
+  .compo {
+    max-width: 200px;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+  .customButton {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .parentBlock {
+    width: 392px;
+  }
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
+  .parentBlock {
+    width: 392px;
+  }
+}
+

@@ -52,6 +52,104 @@
   margin-top: 50px;
   margin-bottom: 30px;
 }
-.block2{
-    align-self: center;
+.block2 {
+  align-self: center;
+}
+
+@media (max-width: 320px) {
+  .formatBlock {
+    display: block;
+    margin-bottom: 100px;
+  }
+  .block1 {
+    margin: 0 auto;
+    margin-bottom: 50px;
+  }
+  .block1,
+  .block1 p,
+  .block1 h3,
+  .block2 {
+    text-align: center;
+  }
+  .block2 .images {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .formatBlock {
+    display: block;
+    margin-bottom: 100px;
+
+  }
+  .block1 {
+    margin: 0 auto;
+    margin-bottom: 50px;
+  }
+  .block1,
+  .block1 p,
+  .block1 h3,
+  .block2 {
+    text-align: center;
+  }
+  .block2 .images {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .formatBlock {
+    display: block;
+      margin-bottom: 100px;
+  }
+  .block1 {
+    margin: 0 auto;
+    margin-bottom: 50px;
+  }
+  .block1,
+  .block1 p,
+  .block1 h3,
+  .block2 {
+    text-align: center;
+  }
+  .block2 .images {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .formatBlock {
+    display: block;
+    transition: all 0.7 esae;
+  }
+  .block1 {
+    margin: 0 auto;
+    margin-bottom: 50px;
+  }
+  .block1,
+  .block1 p,
+  .block1 h3,
+  .block2 {
+    text-align: center;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .block1 {
+    margin-right: 25px;
+    transition: all 0.7 esae;
+  }
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
 }

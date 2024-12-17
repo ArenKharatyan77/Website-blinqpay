@@ -3,7 +3,9 @@ body {
   padding: 0;
   box-sizing: border-box;
 }
-
+#root {
+  padding: 0 16px;
+}
 body {
   background-color: rgba(22, 40, 49, 1) !important;
 }

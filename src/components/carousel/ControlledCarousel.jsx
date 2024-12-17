@@ -16,7 +16,7 @@ function ControlledCarousel() {
       onSelect={handleSelect}
     >
       <Carousel.Item>
-        <Carousel.Caption className="h-100">
+        <Carousel.Caption className="h-100 bottom-0 p-0">
           <div className={styles.carousel2}>
             <h3 className={styles.heading}>Яна Жернова</h3>
             <p className={styles.paragh}>
@@ -41,7 +41,7 @@ function ControlledCarousel() {
         </Carousel.Caption>
       </Carousel.Item>
       <Carousel.Item>
-        <Carousel.Caption className="h-100">
+        <Carousel.Caption className="h-100 bottom-0 p-0">
           <div className={styles.carousel2}>
             <h3 className={styles.heading}>Александра Дмитриева</h3>
             <p className={styles.paragh}>
@@ -65,7 +65,7 @@ function ControlledCarousel() {
         </Carousel.Caption>
       </Carousel.Item>
       <Carousel.Item>
-        <Carousel.Caption className="h-100">
+        <Carousel.Caption className="h-100 bottom-0 p-0">
           <div className={styles.carousel2}>
             <h3 className={styles.heading}>Кира Иванова</h3>
             <p className={styles.paragh}>

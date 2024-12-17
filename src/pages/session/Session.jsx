@@ -33,7 +33,7 @@ const Session = () => {
           </p>
         </div>
         <div className={style.block2}>
-          <img src="./assets/shadow.png" alt="" />
+          <img className={style.images} src="./assets/shadow.png" alt="" />
         </div>
       </div>
       <Footer currentPage={"news" || "sessions" || "blog"} />

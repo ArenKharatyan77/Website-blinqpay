@@ -56,3 +56,144 @@
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
 }
+
+
+@media (max-width: 320px) {
+  .global{
+    display: block;
+    margin: 0 auto;
+    width: unset;
+    max-width: unset;
+    margin-bottom: 50px;
+ }
+ .parent{
+   max-width: unset;
+   justify-content: space-between;
+   max-width: 500px;
+   width: 100%;
+   margin: 0 auto;
+ }
+ .parent>div:first-child{
+  display: none;
+ }
+ .thanksBlock{
+   text-align: center;
+   margin-top: 20px;
+ }
+ .onlyForImages img{
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+ }
+ .flexis div p {
+  font-size: 10px;
+ }
+ .flexis span{
+  font-size: 8px;
+ }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .global{
+    display: block;
+    margin: 0 auto;
+    width: unset;
+    max-width: unset;
+    margin-bottom: 50px;
+    transition: all 0.7s ease;
+
+ }
+ .parent{
+   max-width: unset;
+   justify-content: space-between;
+   max-width: 500px;
+   width: 100%;
+   margin: 0 auto;
+ }
+ .parent>div:first-child{
+  display: none;
+ }
+ .thanksBlock{
+   text-align: center;
+   margin-top: 20px;
+ }
+ .onlyForImages img{
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+ }
+ .flexis p {
+  font-size: 16px;
+ }
+ .flexis span{
+  font-size: 15px;
+ }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .global{
+    display: block;
+    margin: 0 auto;
+    width: unset;
+    max-width: unset;
+    margin-bottom: 50px;
+    transition: all 0.7s ease;
+
+ }
+ .parent{
+   max-width: unset;
+   justify-content: space-between;
+   max-width: 500px;
+   width: 100%;
+   margin: 0 auto;
+ }
+ .parent>div:first-child{
+  display: none;
+ }
+ .thanksBlock{
+   text-align: center;
+   margin-top: 20px;
+ }
+ .onlyForImages img{
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+ }
+
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .global{
+     display: block;
+     margin: 0 auto;
+     width: unset;
+     max-width: unset;
+     margin-bottom: 50px;
+    transition: all 0.7s ease;
+
+  }
+  .parent{
+    max-width: unset;
+    justify-content: space-between;
+    max-width: 500px;
+
+width: 100%;
+margin: 0 auto;  }
+  .parent>div:first-child{
+    display: none;
+  }
+  .thanksBlock{
+    text-align: center;
+    margin: 20px;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
+}

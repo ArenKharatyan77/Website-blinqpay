@@ -1,4 +1,5 @@
 .container {
+  transition: all 0.3s ease;
   max-width: 1076px;
   width: 100%;
   margin: 0 auto;
@@ -35,4 +36,106 @@
 .text span {
   display: block;
   margin-bottom: 30px;
+}
+
+@media (max-width: 320px) {
+  .container div:not(:last-child) {
+    flex-direction: column-reverse;
+  }
+  .container div:not(:last-child) p {
+    margin-top: 20px;
+    font-size: 18px !important;
+    line-height: 30px !important;
+  }
+  .container div:not(:first-child) {
+    flex-direction: column;
+  }
+  .container div:not(:first-child) p {
+    font-size: 18px !important;
+    line-height: 30px !important;
+    margin-top: 20px;
+  }
+  p {
+    margin-top: 20px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .container div:not(:last-child) {
+    flex-direction: column-reverse;
+  }
+  .container div:not(:last-child) p {
+    margin-top: 20px;
+    font-size: 18px !important;
+    line-height: 29px !important;
+  }
+  .container div:not(:first-child) {
+    flex-direction: column;
+  }
+  .container div:not(:first-child) p {
+    font-size: 18px !important;
+    line-height: 29px !important;
+    margin-top: 20px;
+  }
+  p {
+    margin-top: 20px;
+  }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .container div:not(:last-child) {
+    flex-direction: column-reverse;
+  }
+  .container div:not(:last-child) p {
+    margin-top: 20px;
+    font-size: 17px !important;
+    line-height: 27px !important;
+  }
+  .container div:not(:first-child) {
+    flex-direction: column;
+  }
+  .container div:not(:first-child) p {
+    font-size: 17px !important;
+    line-height: 27px !important;
+    margin-top: 20px;
+  }
+  p {
+    margin-top: 20px;
+  }
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container div:not(:last-child) {
+    flex-direction: column-reverse;
+    transition: all 0.3s ease;
+  }
+  .container div:not(:last-child) p {
+    margin-top: 20px;
+    font-size: 16px !important;
+    line-height: 26px !important;
+    transition: all 0.3s ease;
+  }
+  .container div:not(:first-child) {
+    flex-direction: column;
+    transition: all 0.3s ease;
+  }
+  .container div:not(:first-child) p {
+    font-size: 16px !important;
+    line-height: 26px !important;
+    margin-top: 20px;
+    transition: all 0.7s ease;
+  }
+  p {
+    margin-top: 20px;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
 }

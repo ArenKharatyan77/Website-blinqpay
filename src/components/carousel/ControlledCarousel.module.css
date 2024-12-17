@@ -31,4 +31,61 @@
   text-align: left;
   text-underline-position: from-font;
   text-decoration-skip-ink: none;
+  margin: 0 !important;
+}
+
+@media (max-width: 320px) {
+  .carousel2 {
+    padding: 5px 5px;
+  }
+ .carousel2 .paragh {
+    line-height: 11px;
+    font-size: 10px;
+  }
+  .carousel2 .heading{
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .carousel2 {
+    padding: 10px 14px;
+  }
+ .carousel2 .paragh {
+    line-height: 11.8px;
+    font-size: 12.5px;
+  }
+  .carousel2 .heading{
+    font-size: 19px;
+  }
+}
+
+/* Мобильные устройства (от 480px до 768px) */
+@media (min-width: 480px) and (max-width: 768px) {
+  .carousel2 {
+    padding: 10px 30px;
+  }
+  .paragh {
+    font-size: 10px;
+    line-height: 15px;
+  }
+}
+
+/* Планшеты (от 768px до 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .paragh {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .carousel2 {
+    padding: 50px 60px;
+  }
+}
+
+/* Десктопы (от 1024px до 1280px) */
+@media (min-width: 1024px) and (max-width: 1280px) {
+}
+
+/* Большие экраны (от 1280px) */
+@media (min-width: 1280px) {
 }
