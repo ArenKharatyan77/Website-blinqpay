@@ -59,6 +59,12 @@
 
 
 @media (max-width: 320px) {
+  .paragh{
+    font-size: 15px !important;
+  } 
+  span{
+    font-size: 15px !important;
+  }
   .global{
     display: block;
     margin: 0 auto;
@@ -103,6 +109,7 @@
     transition: all 0.7s ease;
 
  }
+
  .parent{
    max-width: unset;
    justify-content: space-between;

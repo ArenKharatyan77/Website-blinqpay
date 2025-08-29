@@ -1,3 +1,5 @@
+/* Основной фон */
+
 .bg {
   background-color: rgba(22, 40, 49, 1) !important;
   padding: 0;
@@ -9,14 +11,23 @@
   width: 100% !important;
   max-width: 1296px !important;
 }
+
+/* Общие стили */
 .flexis {
   gap: 50px;
 }
+
 .nav_btn {
   font-family: "Proxima Nova Condensed", sans-serif;
   background-color: rgba(1, 138, 190, 1);
-  background-color: rgba(255, 255, 255, 1);
+  color: #fff;
+  padding: 9px 15px;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 13px;
+  border: none;
 }
+
 .navbar {
   display: flex;
   align-items: center;
@@ -26,33 +37,17 @@
   justify-content: space-between;
   margin-top: 50px;
 }
-.nav_btn {
-  background-color: #018abe;
-  color: #fff;
-  padding: 9px 15px;
-  border-radius: 3px;
-  font-weight: 600;
-  font-size: 13px;
-  border: none;
-}
 
 .navLinks {
   display: block;
   text-decoration: none;
   color: #ffffff !important;
-}
-.navLinks:not(:first-child) {
-  margin-left: 20px;
-}
-
-.navbar_links {
-  display: flex;
-  gap: 50px;
-}
-.navLinks {
-  text-decoration: none;
   padding: 5px 10px;
   transition: all 0.3s ease;
+}
+
+.navLinks:not(:first-child) {
+  margin-left: 20px;
 }
 
 .navLinks:hover {
@@ -63,6 +58,7 @@
   border-bottom: 2px solid white;
   margin-bottom: -2px; /* Для выравнивания */
 }
+
 .navbar_links {
   display: flex;
   gap: 10px;
@@ -76,47 +72,46 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.5); /* Белая граница с 50% прозрачности */
 }
 
-/* -------media--------- */
+/* Медиа-запросы */
 
+/* Мобильные устройства до 320px */
 @media (max-width: 320px) {
-  .navLinks{
+  .navLinks {
     font-size: 12px;
   }
-  .cstmBtn{
+
+  .cstmBtn {
     font-size: 10px !important;
     margin-top: 20px;
-
   }
 }
 
+/* Устройства от 320px до 480px */
 @media (min-width: 320px) and (max-width: 480px) {
-  .cstmBtn{
+  .cstmBtn {
     font-size: 10px !important;
     margin-top: 20px;
-
   }
 }
 
-/* Мобильные устройства (от 480px до 768px) */
+/* Устройства от 480px до 768px */
 @media (min-width: 480px) and (max-width: 768px) {
-  .cstmBtn{
+  .cstmBtn {
     margin-top: 20px;
-
   }
 }
 
-/* Планшеты (от 768px до 1024px) */
+/* Устройства от 768px до 1024px */
 @media (min-width: 768px) and (max-width: 1024px) {
-  .cstmBtn{
+  .cstmBtn {
     margin-top: 20px;
-
   }
 }
 
-/* Десктопы (от 1024px до 1280px) */
+/* Устройства от 1024px до 1280px */
 @media (min-width: 1024px) and (max-width: 1280px) {
 }
 
-/* Большие экраны (от 1280px) */
+/* Устройства от 1280px и выше */
 @media (min-width: 1280px) {
 }
